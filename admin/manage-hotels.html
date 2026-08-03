@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manage Hotels — Harborview Admin</title>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="admin-topbar">
+        <div>
+          <span class="eyebrow">Admin · Hotels</span>
+          <h1>Manage hotels</h1>
+        </div>
+      </div>
+
+      <div class="admin-form-card">
+        <h3 id="form-title">Add a hotel</h3>
+        <form id="hotel-form">
+          <input type="hidden" id="hotel-id">
+          <div class="admin-form-grid">
+            <div class="field">
+              <label for="hotel-name">Name</label>
+              <input type="text" id="hotel-name" required placeholder="Sea View Resort">
+            </div>
+            <div class="field">
+              <label for="hotel-city">City</label>
+              <input type="text" id="hotel-city" required placeholder="Goa">
+            </div>
+            <div class="field">
+              <label for="hotel-rating">Rating</label>
+              <input type="number" id="hotel-rating" min="0" max="5" step="0.1" placeholder="4.5">
+            </div>
+            <div class="field" style="grid-column: 1/-1;">
+              <label for="hotel-address">Address</label>
+              <input type="text" id="hotel-address" placeholder="Calangute Beach Road, Goa">
+            </div>
+            <div class="admin-form-actions">
+              <button type="submit" class="btn btn-brass" id="hotel-submit">Add hotel</button>
+              <button type="button" class="btn btn-ghost" id="hotel-cancel-edit" style="display:none;">Cancel edit</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th>Name</th><th>City</th><th>Rating</th><th>Address</th><th></th></tr>
+          </thead>
+          <tbody id="hotels-tbody">
+            <tr><td colspan="5"><div class="loader-wrap"><div class="loader"></div></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="../js/config.js"></script>
+<script src="../js/utils.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/nav.js"></script>
+<script src="../js/manage-hotels.js"></script>
+</body>
+</html>

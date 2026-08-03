@@ -1,0 +1,35 @@
+.admin-topbar{
+  display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-4); flex-wrap: wrap;
+  margin-bottom: var(--space-6);
+}
+.admin-form-card{
+  background: var(--paper); border: 1px solid var(--line-soft); border-radius: var(--radius-lg);
+  padding: var(--space-6); margin-bottom: var(--space-6);
+}
+.admin-form-card h3{ margin-bottom: var(--space-4); }
+.admin-form-grid{ display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); align-items: end; }
+@media (max-width: 860px){ .admin-form-grid{ grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px){ .admin-form-grid{ grid-template-columns: 1fr; } }
+.admin-form-grid .field{ margin: 0; }
+.admin-form-actions{ display: flex; gap: var(--space-3); grid-column: 1/-1; }
+
+.pending-toolbar{ display: flex; justify-content: flex-end; margin-bottom: var(--space-4); }
+
+.charts-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    margin-top:30px;
+}
+
+.chart-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.chart-card canvas{
+    width:100% !important;
+    height:350px !important;
+}

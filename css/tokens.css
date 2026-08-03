@@ -1,0 +1,67 @@
+/* ============================================================
+   DESIGN TOKENS — "Harbor & Brass" system
+   A coastal boutique-hotel identity: deep ink teal, warm ivory,
+   brass gold accent. Signature motif: the arched window and the
+   perforated ticket-stub, both drawn from real hospitality objects.
+   ============================================================ */
+
+:root{
+  /* ---- Color: ink & shore ---- */
+  --ink:            #0F2C2A;   /* deep teal ink — dark surfaces, primary headings */
+  --ink-2:          #17403C;   /* lighter ink for gradients / hover on dark */
+  --ink-soft:       #244B46;   /* borders on dark surfaces */
+  --ivory:          #FAF6EC;   /* main page background */
+  --ivory-2:        #F1EADA;   /* secondary panel background */
+  --mist:           #E9F0EA;   /* cool alt-section background */
+  --paper:          #FFFFFF;   /* card surfaces on ivory */
+
+  --brass:          #B98A2E;   /* primary accent — CTAs, active states */
+  --brass-light:    #E3BE6E;   /* hover / highlight */
+  --brass-dark:     #8C6A1F;   /* pressed state, text-on-ivory accent */
+
+  --ember:          #B14A2C;   /* reserved for cancel / destructive actions */
+  --ember-light:    #F4DCD3;   /* destructive bg tint */
+  --moss:           #4C7A5E;   /* success / confirmed */
+  --moss-light:     #DCEBE1;   /* success bg tint */
+  --amber-pend:     #A87A22;   /* pending status */
+  --amber-pend-light:#F1E4C6;  /* pending bg tint */
+
+  --text:           #1E2321;   /* body text, charcoal */
+  --text-soft:      #5B6560;   /* secondary text */
+  --text-on-ink:    #F2ECDD;   /* text on dark surfaces */
+  --line:           #DCD1B8;   /* hairline dividers, warm stone */
+  --line-soft:      #EAE2CE;
+
+  /* ---- Type ---- */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-body:    "Manrope", "Segoe UI", sans-serif;
+  --font-mono:    "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+
+  /* ---- Scale ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 22px;
+  --radius-arch: 999px 999px 12px 12px; /* used with explicit border-radius per-side elsewhere */
+
+  --shadow-sm: 0 1px 2px rgba(15,44,42,0.08);
+  --shadow-md: 0 8px 24px rgba(15,44,42,0.12);
+  --shadow-lg: 0 20px 48px rgba(15,44,42,0.18);
+
+  --container: 1180px;
+  --ease: cubic-bezier(.22,.68,0,1);
+}
+
+@media (prefers-color-scheme: dark){
+  /* Intentionally not auto-switching to a full dark theme — the ink/ivory
+     pairing is the brand, not a light-mode default. Kept as a hook only. */
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choose a Room — Harborview</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/hotels.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <section class="section" style="padding-bottom: 0;">
+    <div class="container">
+      <a href="hotels.html" class="btn btn-ghost btn-sm" style="margin-bottom: var(--space-4);">&larr; Back to hotels</a>
+      <span class="eyebrow" id="hotel-city">Hotel</span>
+      <h1 id="hotel-name">Choose a room</h1>
+      <p id="stay-sub" class="results-sub"></p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: var(--space-5);">
+    <div class="container">
+      <div id="rooms-list" class="grid-rooms"><div class="loader-wrap"><div class="loader"></div></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/api.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/rooms.js"></script>
+</body>
+</html>

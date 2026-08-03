@@ -1,0 +1,5 @@
+.results-sub{ font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-soft); margin-top: -4px; }
+.hc-visual.tone-1{ background: linear-gradient(160deg,#1A403D,#0F2C2A); }
+.hc-visual.tone-2{ background: linear-gradient(160deg,#244B46,#123B3A); }
+.hc-visual.tone-3{ background: linear-gradient(160deg,#2C5951,#173F3A); }
+.hc-visual.tone-4{ background: linear-gradient(160deg,#17403C,#0F2C2A); }

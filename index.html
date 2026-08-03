@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign in — Harborview</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <section class="auth-section">
+    <div class="container auth-grid">
+      <div class="auth-visual arch arch-frame">
+        <svg viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a hotel key and window">
+          <rect width="420" height="520" fill="#0F2C2A"/>
+          <rect width="420" height="520" fill="#17403C" opacity="0.5"/>
+          <circle cx="210" cy="200" r="70" fill="none" stroke="#E3BE6E" stroke-width="2" opacity="0.8"/>
+          <circle cx="210" cy="200" r="24" fill="none" stroke="#E3BE6E" stroke-width="2"/>
+          <rect x="205" y="255" width="10" height="120" fill="#E3BE6E" opacity="0.8"/>
+          <rect x="205" y="330" width="34" height="10" fill="#E3BE6E" opacity="0.8"/>
+          <rect x="205" y="350" width="24" height="10" fill="#E3BE6E" opacity="0.8"/>
+        </svg>
+      </div>
+
+      <div class="auth-card">
+        <span class="eyebrow">Welcome back</span>
+        <h1>Sign in</h1>
+        <p>Sign in to continue your booking, view your stays, or manage the property (admin).</p>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" required minlength="4">
+          </div>
+          <button type="submit" class="btn btn-brass btn-block" id="login-submit">Sign in</button>
+        </form>
+
+        <p class="auth-switch">New to Harborview? <a href="register.html">Create an account</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/api.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

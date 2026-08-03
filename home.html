@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harborview — Find your room with a view</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Coastal stays, curated</span>
+        <h1>Find your<br>room with a view.</h1>
+        <p class="hero-sub">Search hotels by city and dates, compare real availability, and book a room in a few honest steps — no fees hidden until checkout.</p>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>Hotels listed</span></div>
+          <div><strong>18</strong><span>Cities covered</span></div>
+          <div><strong>4.6</strong><span>Average rating</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual arch arch-frame">
+        <svg viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a hotel window overlooking the sea">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1A403D"/>
+              <stop offset="1" stop-color="#0F2C2A"/>
+            </linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2C5951"/>
+              <stop offset="1" stop-color="#173F3A"/>
+            </linearGradient>
+          </defs>
+          <rect width="420" height="520" fill="url(#sky)"/>
+          <circle cx="300" cy="120" r="46" fill="#E3BE6E" opacity="0.9"/>
+          <rect x="0" y="330" width="420" height="190" fill="url(#sea)"/>
+          <path d="M0 330 Q35 318 70 330 T140 330 T210 330 T280 330 T350 330 T420 330" stroke="#E3BE6E" stroke-width="2" fill="none" opacity="0.5"/>
+          <path d="M0 360 Q35 348 70 360 T140 360 T210 360 T280 360 T350 360 T420 360" stroke="#E3BE6E" stroke-width="1.4" fill="none" opacity="0.3"/>
+          <polygon points="60,330 110,240 160,330" fill="#0F2C2A" opacity="0.55"/>
+          <polygon points="230,330 300,215 380,330" fill="#0F2C2A" opacity="0.7"/>
+          <rect x="140" y="410" width="10" height="60" fill="#0F2C2A" opacity="0.6"/>
+          <ellipse cx="145" cy="405" rx="22" ry="10" fill="#0F2C2A" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section search-section">
+    <div class="container">
+      <form id="search-form" class="search-panel" novalidate>
+        <div class="field" style="margin:0;">
+          <label for="s-city">City</label>
+          <input type="text" id="s-city" name="city" placeholder="e.g. Goa" autocomplete="off" required>
+        </div>
+        <div class="field" style="margin:0;">
+          <label for="s-checkin">Check in</label>
+          <input type="date" id="s-checkin" name="checkInDate" required>
+        </div>
+        <div class="field" style="margin:0;">
+          <label for="s-checkout">Check out</label>
+          <input type="date" id="s-checkout" name="checkOutDate" required>
+        </div>
+        <div class="field" style="margin:0;">
+          <label for="s-guests">Guests</label>
+          <select id="s-guests" name="guests" required>
+            <option value="1">1 guest</option>
+            <option value="2" selected>2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+            <option value="5">5+ guests</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-brass" id="search-submit">Search hotels</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">How it works</span>
+          <h2>Booking a stay, honestly simple.</h2>
+        </div>
+      </div>
+      <div class="rail how-rail">
+        <div class="rail-step done"><div class="rail-dot">1</div><div class="rail-label">Search</div></div>
+        <div class="rail-line"></div>
+        <div class="rail-step"><div class="rail-dot">2</div><div class="rail-label">Choose a room</div></div>
+        <div class="rail-line"></div>
+        <div class="rail-step"><div class="rail-dot">3</div><div class="rail-label">Confirm details</div></div>
+        <div class="rail-line"></div>
+        <div class="rail-step"><div class="rail-dot">4</div><div class="rail-label">Pay & done</div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/api.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

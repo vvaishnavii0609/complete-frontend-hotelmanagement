@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — Harborview</title>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow">Admin</span>
+      <h1>Manage your property</h1>
+      <p style="margin-bottom: var(--space-6);">Everything guests can book, from here.</p>
+
+      <div class="admin-cards">
+        <a class="admin-card" href="manage-hotels.html">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 21V10l8-6 8 6v11" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 21v-7h6v7" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Manage hotels</h3>
+          <p>Add, edit, and remove hotel listings guests can search for.</p>
+          <span class="go">Open &rarr;</span>
+        </a>
+        <a class="admin-card" href="manage-rooms.html">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="10" width="18" height="9" rx="1.4" stroke="currentColor" stroke-width="1.6"/><path d="M6 10V7a2 2 0 012-2h8a2 2 0 012 2v3" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Manage rooms</h3>
+          <p>Control room types, capacity, and nightly pricing per hotel.</p>
+          <span class="go">Open &rarr;</span>
+        </a>
+        <a class="admin-card" href="manage-bookings.html">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M7 7V5a2 2 0 012-2h6a2 2 0 012 2v2" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Manage bookings</h3>
+          <p>Review pending bookings and approve or reject each one.</p>
+          <span class="go">Open &rarr;</span>
+        </a>
+      </div>
+
+
+        <div class="charts-grid">
+
+            <div class="chart-card">
+                <h3>Hotels by City</h3>
+                <canvas id="cityChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Booking Status</h3>
+                <canvas id="bookingChart"></canvas>
+            </div>
+
+        </div>
+
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../js/config.js"></script>
+<script src="../js/utils.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/nav.js"></script>
+<script src="../js/admin-dashboard.js"></script>
+</body>
+</html>

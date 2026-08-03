@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create account — Harborview</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <section class="auth-section">
+    <div class="container auth-grid">
+      <div class="auth-visual arch arch-frame">
+        <svg viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a hotel window">
+          <rect width="420" height="520" fill="#0F2C2A"/>
+          <rect width="420" height="520" fill="#244B46" opacity="0.4"/>
+          <rect x="120" y="80" width="180" height="240" rx="4" fill="none" stroke="#E3BE6E" stroke-width="2"/>
+          <line x1="210" y1="80" x2="210" y2="320" stroke="#E3BE6E" stroke-width="1.4" opacity="0.6"/>
+          <line x1="120" y1="200" x2="300" y2="200" stroke="#E3BE6E" stroke-width="1.4" opacity="0.6"/>
+          <circle cx="210" cy="150" r="34" fill="#E3BE6E" opacity="0.85"/>
+        </svg>
+      </div>
+
+      <div class="auth-card">
+        <span class="eyebrow">Join Harborview</span>
+        <h1>Create your account</h1>
+        <p>Register once to book rooms, track your stays, and check out faster next time.</p>
+
+        <form id="register-form" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Rahul Sharma" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="role">Account type</label>
+            <select id="role" name="role" required>
+              <option value="USER" selected>User</option>
+              <option value="ADMIN">Admin</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" placeholder="••••••••" required minlength="4">
+            </div>
+            <div class="field">
+              <label for="confirm">Confirm password</label>
+              <input type="password" id="confirm" name="confirm" placeholder="••••••••" required minlength="4">
+              <div class="field-error" id="confirm-error">Passwords don't match.</div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-brass btn-block" id="register-submit">Create account</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <a href="index.html">Sign in</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/api.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment — Harborview</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <section class="section">
+    <div class="container narrow">
+      <div class="rail">
+        <div class="rail-step done"><div class="rail-dot">1</div><div class="rail-label">Search</div></div>
+        <div class="rail-line"></div>
+        <div class="rail-step done"><div class="rail-dot">2</div><div class="rail-label">Room</div></div>
+        <div class="rail-line"></div>
+        <div class="rail-step done"><div class="rail-dot">3</div><div class="rail-label">Confirm details</div></div>
+        <div class="rail-line"></div>
+        <div class="rail-step active"><div class="rail-dot">4</div><div class="rail-label">Pay & done</div></div>
+      </div>
+
+      <span class="eyebrow">Booking <span id="booking-id-eyebrow">—</span></span>
+      <h1>Complete payment</h1>
+
+      <div id="payment-stub" class="stub">
+        <div class="loader-wrap"><div class="loader"></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/api.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/payment.js"></script>
+</body>
+</html>
